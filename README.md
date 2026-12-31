@@ -1,4 +1,4 @@
-# CSIT881 NIFTY 50 Investment Opportunity Scanner
+#  Investment Opportunity Scanner
 
 Academic Python project for **CSIT881 Programming and Data Structures**.
 
