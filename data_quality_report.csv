@@ -1,0 +1,11 @@
+Check,Value,Status,Details
+constituent_count,50,OK,
+missing_symbols,0,OK,
+duplicate_symbols,0,OK,
+duplicate_isins,0,OK,
+blank_company_names,0,OK,
+blank_industries,0,OK,
+master_constituents,50,OK,NIFTY 50 membership is the supplied list and can change over time.
+scored_constituents,50,OK,Unscored rows remain visible in opportunity_scores.csv.
+missing_pe,2,INFO,Missing P/E is not invented; scores are renormalised.
+data_period_note,,INFO,"Prices are historical Yahoo Finance daily bars, not real-time quotes."
